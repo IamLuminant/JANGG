@@ -19,8 +19,7 @@ public class JANGG : ModuleRules
 			"GameplayStateTreeModule",
 			"UMG",
 			"Slate",
-            "LuminantExpansion",
-			"LuminantExpansionEditor"
+            "LuminantExpansion"
         });
 
 		PrivateDependencyModuleNames.AddRange(new string[] { });
